@@ -1,0 +1,2 @@
+# Jurnal
+Semua tentang diriku
